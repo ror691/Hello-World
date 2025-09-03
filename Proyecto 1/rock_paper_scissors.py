@@ -4,7 +4,7 @@ import random
 
 print("¡Bienvenido al juego de Rock, Paper, Scissors, lizard o spock!")
 
-while True:
+
               
 computer = random.randint(1,5)
 

@@ -8,12 +8,9 @@ print
 
 input("Presiona enter para continuar...")
 
-
-
-
 import random
 
-Magic_8_Ball= random.randint(1, 8)
+Magic_8_Ball= random.randint(1, 9)
 
 if Magic_8_Ball == 1:
     print("Sí, definitivamente.")

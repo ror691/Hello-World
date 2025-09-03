@@ -1,13 +1,11 @@
-#Teorema de Pitagoras
+# Teorema de Pitágoras
 
-a=int(input("Valor de a:"))
+a = int(input("Introduce el valor de a: "))
 
-b=int(input("Valor de b:"))
+b = int(input("Introduce el valor de b: "))
 
+# Cálculo de la hipotenusa
 
-#Calculo de la hipotenusa
+c = (a**2 + b**2) ** 0.5
 
-
-c=input(a**2 + b**2) **0,5
-
-print=(c)
+print("La hipotenusa es:", c)
